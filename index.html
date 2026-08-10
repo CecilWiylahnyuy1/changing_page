@@ -1,0 +1,30 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM MANUPULATION DEMO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>DOM basics: textContent, classList, style</h1>
+
+<div class="card">
+  <h2>1. Dark mode toggle (classList)</h2>
+  <p>This button adds/removes a <code>dark-mode</code> class on
+    <code>&lt;body&gt;</code>. All the colors above are CSS variables that
+    change automatically when that class is present.</p>
+  <button id="theme-btn">Toggle dark mode</button>
+</div>
+
+<div class="card">
+    <h2>2. Changing text on click (textContent + style)</h2>
+    <p id="message">Click the button to see software engineering facts.</p>
+    <button id="text-btn">Click me</button>
+    <button id="bold-btn">Bold</button>
+    <button id="larger-btn">Larger</button>
+    <button id="color-btn">Color</button>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
